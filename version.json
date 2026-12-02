@@ -1,8 +1,8 @@
 {
-  "version": "1.83.0",
-  "url": "https://media.githubusercontent.com/media/Holasoydany777/derivaland-versiones/main/modpack/Coralosis-Modpack-1.83.0.zip",
-  "sha256": "adf8f325155f52289ddda11e7e217fe29720cbf0616872df729512bed91ad4ab",
-  "size": 292026760,
+  "version": "1.84.0",
+  "url": "https://media.githubusercontent.com/media/Holasoydany777/derivaland-versiones/main/modpack/Coralosis-Modpack-1.84.0.zip",
+  "sha256": "0544a44aec133957b263f47d8c37f4f4034c27d7b6a0bcf3a0f37899dd107d53",
+  "size": 296349144,
   "launcher": {
     "version": "1.9.0",
     "url": "https://raw.githubusercontent.com/Holasoydany777/derivaland-versiones/main/launcher/Launcher-Derivaland-Setup-1.9.0.exe",
@@ -22,6 +22,13 @@
   },
   "admins": [],
   "historial_modpack": [
+    {
+      "version": "1.83.0",
+      "url": "https://media.githubusercontent.com/media/Holasoydany777/derivaland-versiones/33624a62f5bf55f199172bcd59fab504eee63b4f/modpack/Coralosis-Modpack-1.83.0.zip",
+      "sha256": "adf8f325155f52289ddda11e7e217fe29720cbf0616872df729512bed91ad4ab",
+      "size": 292026760,
+      "fecha": "2026-12-02T21:06:42.657388+00:00"
+    },
     {
       "version": "1.65.0",
       "url": "https://media.githubusercontent.com/media/Holasoydany777/derivaland-versiones/d6b3d07b642ae8c08821dec5d088fc50d7ed0abc/modpack/Coralosis-Modpack-1.65.0.zip",
@@ -164,7 +171,8 @@
     "1.54.5": "• Junta la 1.54.1 con lo que solo tenía la 1.25.3: vuelven las SUBASTAS EN DIRECTO (/subasta empezar <precio> [segundos] [subida], se puja con /pujar o los botones del chat, Atril de subasta en la pestaña del casino) y los TORNEOS de póker y blackjack (/torneo empezar poker|blackjack <premio> [inscripción], /torneo apuntarme, /torneo comenzar).\n• Vuelve a ir dentro el Teaser Tráiler 2 (/teasertrailer2 accion en un mundo de un jugador).\n• Trae todo lo de la 1.54.1: cámaras de seguridad, Mercado Negro como mod aparte, la gema del pozo nueva, Gran Casino con la oficina del dueño y mucho más (lo tienes entero en Novedades).",
     "1.60.0": "• Va todo junto: subastas y torneos del casino, Teaser Tráiler 2, cámaras arregladas (con Sodium, Iris y shaders), Mercado Negro 1.1.0 con dados en 3D y balanza animada.\n• La Coralina pelea como un jugador: falla golpes, gira la cabeza como una persona, corre a la velocidad de un jugador y con el arco ya no es un láser.\n• «La Coralina construye» (semana 4): telarañas, lava, agua, muros, torres y rompe bloques.\n• /summon coralosis:coralina sale como copia del jugador más cercano. Todo explicado en Novedades.",
     "1.65.0": "• LA CORALINA IMITA VUESTRAS VOCES: la que te copia habla con tu voz del chat de voz (/coralosis voz no para que no use la tuya).\n• VA MÁS FLUIDO: ScalableLux (luz mucho más rápida), Entity Culling y More Culling nuevos, y shaders más ligeros. Si va lento: Opciones > Shaders > Ajustes > perfil Bajo, o apaga «Sombras de mobs y muebles».\n• SHADERS NUEVOS (Derivaland Shaders 2): agua que refleja y deja ver el fondo, sombreado de contacto, hojas a contraluz, bruma en la lejanía, cielo y atardeceres nuevos y antialiasing.",
-    "1.83.0": "• PANTALLA DE INICIO DE DERIVALAND: el logo animado del launcher y solo Jugar, Opciones y Cerrar Minecraft. Jugar te mete directo en el servidor de la serie y al salir vuelves aquí.\n• JEFES MÁS ÉPICOS: el Capitán, el Guardián, el Kraken y Bajamar rehechos, con cinemáticas de aparición, música propia, nidos y dungeons nuevas.\n• EL HUD A TU GUSTO (tecla J): mirilla que dice qué miras, minimapa nuevo y la armadura y las manos al lado de la barra; todo se mueve y cambia de tamaño.\n• Logros de Derivaland, la vida de todos en el TAB, misiones diarias, instrumentos y protección contra trampas. El End está cerrado esta temporada. Todo explicado en Novedades."
+    "1.83.0": "• PANTALLA DE INICIO DE DERIVALAND: el logo animado del launcher y solo Jugar, Opciones y Cerrar Minecraft. Jugar te mete directo en el servidor de la serie y al salir vuelves aquí.\n• JEFES MÁS ÉPICOS: el Capitán, el Guardián, el Kraken y Bajamar rehechos, con cinemáticas de aparición, música propia, nidos y dungeons nuevas.\n• EL HUD A TU GUSTO (tecla J): mirilla que dice qué miras, minimapa nuevo y la armadura y las manos al lado de la barra; todo se mueve y cambia de tamaño.\n• Logros de Derivaland, la vida de todos en el TAB, misiones diarias, instrumentos y protección contra trampas. El End está cerrado esta temporada. Todo explicado en Novedades.",
+    "1.84.0": "• DÖNER KEBAB DE DERIVALAND: pestaña nueva con asadores de pollo y ternera, freidora, plancha, vitrina de ingredientes, mostrador, caja registradora, mesa de los pinchos, nevera de Deriva Cola y carteles con los menús del 1 al 10.\n• COMIDA NUEVA: kebab en pan de pita, durum, lahmacun, Döner Box, patatas fritas, falafel y Deriva Cola."
   },
   "modo_serie": {
     "activo": false,
